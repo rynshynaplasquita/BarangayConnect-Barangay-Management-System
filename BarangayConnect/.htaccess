@@ -1,0 +1,5 @@
+DirectoryIndex welcome.php index.php
+Options -Indexes
+<FilesMatch "\.(sql|md|txt)$">
+ Require all denied
+</FilesMatch>

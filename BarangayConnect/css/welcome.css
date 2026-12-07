@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif}
+body{color:#fff}
+.welcome-page{min-height:100vh;background:radial-gradient(circle at 15% 10%,#2f8cf5 0,#123ca7 28%,#071a69 66%,#041144 100%);overflow:hidden}
+.welcome-page:before,.welcome-page:after{content:"";position:fixed;border-radius:50%;background:rgba(255,255,255,.06);pointer-events:none}
+.welcome-page:before{width:430px;height:430px;right:-130px;top:-120px}
+.welcome-page:after{width:520px;height:520px;left:-250px;bottom:-280px}
+.welcome-shell{min-height:100vh;display:grid;place-items:center;padding:35px 20px;position:relative}
+.welcome-card{width:min(760px,100%);padding:58px 65px;text-align:center;border:1px solid rgba(255,255,255,.2);border-radius:28px;background:rgba(11,36,116,.76);box-shadow:0 30px 80px rgba(0,0,0,.28);backdrop-filter:blur(9px)}
+.welcome-logo{width:112px;height:112px;margin:0 auto 20px;padding:6px;border-radius:50%;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.welcome-logo img{width:100%;height:100%;display:block;object-fit:cover;border-radius:50%}
+.welcome-kicker{font-size:11px;letter-spacing:2px;font-weight:900;color:#bfcdf6}
+.welcome-card h1{margin:12px 0 13px;font-size:clamp(35px,6vw,58px);letter-spacing:-1.5px}
+.welcome-card h1 span{display:block;color:#76b0ff}
+.welcome-card p{max-width:600px;margin:0 auto;color:#dbe5ff;font-size:15px;line-height:1.75}
+.welcome-actions{margin-top:31px}
+.welcome-primary{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:14px 22px;border-radius:11px;background:linear-gradient(90deg,#2f8cf5,#1768f3);color:#fff;text-decoration:none;font-weight:900;box-shadow:0 10px 25px rgba(31,103,242,.3);transition:.18s}
+.welcome-primary:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.welcome-note{margin-top:16px;color:#bdcdf3;font-size:11px;font-weight:700}
+.welcome-note span{color:#35c980;margin-right:5px}
+.welcome-shell footer{position:absolute;bottom:18px;color:#aebef0;font-size:10px}
+@media(max-width:600px){.welcome-card{padding:42px 25px}.welcome-logo{width:92px;height:92px}}
